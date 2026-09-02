@@ -1,4 +1,4 @@
-# Team Tutoring System
+# Collaborative-Team-Tutoring-System
 
 A child-friendly **AI-powered tutoring and learning assistant** built with **Google Gemini and Streamlit**. The system provides conversational learning, AI-generated lesson scripts, image understanding, voice input/output, and multilingual interaction in a simple and engaging interface designed for young children.
 
